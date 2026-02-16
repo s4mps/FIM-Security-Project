@@ -1,0 +1,4 @@
+This is confidential file. File should not be accessible or be changed. This is demo dile. 
+This is important file.
+Here are very confidential things.
+modified -> new added
